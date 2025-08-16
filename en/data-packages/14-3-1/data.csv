@@ -1,0 +1,10 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,UPPER_BOUND,LOWER_BOUND,SOURCE_DETAIL,SERIES,REF_AREA,CUST_BREAKDOWN,UNIT_MEASURE,CUST_BREAKDOWN_LB,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2013,A,0,Mooring Name: Algoa | LATITUDE: -32.668 | LONGITUDE: 17.77,8.282,7.442,Intergovernmental Oceanographic Commission (IOC) of UNESCO,ER_OAW_MNACD,710,C01,PH,Algoa,2025-03-28T00:00:00,2015,8.039
+2014,A,0,Mooring Name: Algoa | LATITUDE: -32.668 | LONGITUDE: 17.77,8.282,7.442,Intergovernmental Oceanographic Commission (IOC) of UNESCO,ER_OAW_MNACD,710,C01,PH,Algoa,2025-03-28T00:00:00,2015,8.049
+2015,A,0,Mooring Name: Algoa | LATITUDE: -32.668 | LONGITUDE: 17.77,8.282,7.442,Intergovernmental Oceanographic Commission (IOC) of UNESCO,ER_OAW_MNACD,710,C01,PH,Algoa,2025-03-28T00:00:00,2015,7.93
+2018,A,0,Mooring Name: Inshore | LATITUDE: -34.16 | LONGITUDE: 25.69,8.41,7.97,Intergovernmental Oceanographic Commission (IOC) of UNESCO,ER_OAW_MNACD,710,C02,PH,Inshore,2025-03-28T00:00:00,2020,8.05
+2019,A,0,Mooring Name: Inshore | LATITUDE: -34.16 | LONGITUDE: 25.69,8.41,7.97,Intergovernmental Oceanographic Commission (IOC) of UNESCO,ER_OAW_MNACD,710,C02,PH,Inshore,2025-03-28T00:00:00,2020,8.04
+2020,A,0,Mooring Name: Inshore | LATITUDE: -34.16 | LONGITUDE: 25.69,8.41,7.97,Intergovernmental Oceanographic Commission (IOC) of UNESCO,ER_OAW_MNACD,710,C02,PH,Inshore,2025-03-28T00:00:00,2020,8.07
+2018,A,0,Mooring Name: Offshore| LATITUDE: -34.034 | LONGITUDE: 25.73,8.05,7.98,Intergovernmental Oceanographic Commission (IOC) of UNESCO,ER_OAW_MNACD,710,C03,PH,Offshore,2025-03-28T00:00:00,2020,8.02
+2019,A,0,Mooring Name: Offshore| LATITUDE: -34.034 | LONGITUDE: 25.73,8.05,7.98,Intergovernmental Oceanographic Commission (IOC) of UNESCO,ER_OAW_MNACD,710,C03,PH,Offshore,2025-03-28T00:00:00,2020,8.03
+2020,A,0,Mooring Name: Offshore| LATITUDE: -34.034 | LONGITUDE: 25.73,8.05,7.98,Intergovernmental Oceanographic Commission (IOC) of UNESCO,ER_OAW_MNACD,710,C03,PH,Offshore,2025-03-28T00:00:00,2020,8.01

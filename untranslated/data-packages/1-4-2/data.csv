@@ -1,0 +1,5 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2016,A,0,Total population is restricted to household head and wife due to data limitations.,Demographic and Health Survey,SP_LGL_LNDDOC,710,None,PT,2024-11-07T00:00:00,2016,15.7719
+2016,A,0,Total population is restricted to household head and wife due to data limitations.,Demographic and Health Survey,SP_LGL_LNDDOC,710,F,PT,2024-11-07T00:00:00,2016,10.63791
+2016,A,0,Total population is restricted to household head and wife due to data limitations.,Demographic and Health Survey,SP_LGL_LNDSTR,710,None,PT,2024-11-07T00:00:00,2016,25.35415
+2016,A,0,Total population is restricted to household head and wife due to data limitations.,Demographic and Health Survey,SP_LGL_LNDSTR,710,F,PT,2024-11-07T00:00:00,2016,80.54678

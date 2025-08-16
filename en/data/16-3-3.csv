@@ -1,0 +1,3 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2018,A,0,Population aged 16 years and older. The value referes to the share of people who experienced a dispute.,"Governance, Public Safety and Justice Survey (GPSJS) 2021/22",SP_DISP_RESOL,710,PT,2025-03-21T00:00:00,2021,11.9
+2021,A,0,Population aged 16 years and older. The value referes to the share of people who experienced a dispute.,"Governance, Public Safety and Justice Survey (GPSJS) 2021/22",SP_DISP_RESOL,710,PT,2025-03-21T00:00:00,2021,21.0

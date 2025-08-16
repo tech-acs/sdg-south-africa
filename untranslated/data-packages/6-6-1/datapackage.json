@@ -1,0 +1,125 @@
+{
+  "resources": [
+    {
+      "path": "data.csv",
+      "name": "data",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer"
+          },
+          {
+            "name": "OBS_STATUS",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "B",
+                "A",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "UNIT_MULT",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "0",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "COMMENT_OBS",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Extent area change calculated using the median spatial extent for the new baseline reference period (2000-2019)",
+                "Represent 1996 proxy",
+                "The surface water dynamics dataset (representing both permanent and seasonal water) currently available on the SDG661 data portal did not disaggregate surface waters into water resource types (i.e. reservoirs, estuaries, lakes, rivers).  Differing definitions of ecosystem types between the South African ecosystem classification systems for inland and coastal systems and the SDG6.6.1 definitions. In addition to the above review, there were some discrepancies that were identified on the HydroBasins and Administrative Boundaries.\nSDG 6.6.1-2020 DATA DRIVE RSA Response to UNEP Final 26 June 2020 Data submitted through SDG6.6.1 data portal has provided further emphasis on the need for South Africa to continue working on finding ways to develop not just statics at a point in time, but to provide continuous datasets that enable the detection of actual trends in water-related ecosystems, in such a way that allows for comparison with global datasets. It is believed that this can be achieved by working with UNEP to improve that datasets being generated for SDG66.1 reporting at a global scale. This collaboration would include using the South African datasets to improve the representation of ecosystem types. There is also a large opportunity for RSA to benefit from the SDG66.1 initiative through future alignment and interaction.",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "SOURCE_DETAIL",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Global Surface Water Explorer extraction for UN Environment Programme",
+                "Ramsar National Report COP14",
+                "Environment Live",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "SERIES",
+            "type": "string"
+          },
+          {
+            "name": "REF_AREA",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "710",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "COMPOSITE_BREAKDOWN",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "None",
+                "DL_EXTREME",
+                "DL_HIGH",
+                "DL_LOW",
+                "DL_MEDIUM",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "UNIT_MEASURE",
+            "type": "string"
+          },
+          {
+            "name": "DATA_LAST_UPDATE",
+            "type": "string"
+          },
+          {
+            "name": "TIME_DETAIL",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "2017-2021",
+                "2021",
+                "2019-2023",
+                "2018-2021",
+                "2020",
+                "2014-2016",
+                "2016-2018",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "Value",
+            "type": "number"
+          }
+        ]
+      }
+    }
+  ],
+  "profile": "data-package",
+  "name": "6-6-1",
+  "title": "Change in the extent of water-related ecosystems over time"
+}

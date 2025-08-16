@@ -1,0 +1,105 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2002,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.00556
+2003,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.04188
+2004,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.12247
+2005,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.33399
+2006,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.67025
+2007,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.74809
+2008,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.83342
+2009,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.92985
+2010,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,None,PER_100_POP,2025-03-03T00:00:00,2023,,1.41945
+2011,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,None,PER_100_POP,2025-03-03T00:00:00,2023,,1.71148
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,None,PER_100_POP,2025-03-03T00:00:00,2023,,2.05866
+2013,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,None,PER_100_POP,2025-03-03T00:00:00,2023,,2.954
+2014,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,None,PER_100_POP,2025-03-03T00:00:00,2023,,3.06919
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,None,PER_100_POP,2025-03-03T00:00:00,2023,,2.48459
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,None,PER_100_POP,2025-03-03T00:00:00,2023,,2.00974
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,None,PER_100_POP,2025-03-03T00:00:00,2023,,1.94879
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,None,PER_100_POP,2025-03-03T00:00:00,2023,,1.88868
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,None,PER_100_POP,2025-03-03T00:00:00,2023,,2.09834
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,None,PER_100_POP,2025-03-03T00:00:00,2023,,2.15159
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,None,PER_100_POP,2025-03-03T00:00:00,2023,,2.75541
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,None,PER_100_POP,2025-03-03T00:00:00,2023,,3.12297
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,None,PER_100_POP,2025-03-03T00:00:00,2023,,3.40566
+2014,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00736
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.16276
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.07888
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.1461
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.08359
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.10492
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.01353
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00837
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.01278
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.01008
+2014,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,1.16318
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,1.90236
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,1.47974
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,1.20521
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,1.11058
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,1.00065
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.73253
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.36077
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.22426
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.13691
+2014,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.30167
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.41946
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.45112
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.59748
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.69451
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.99277
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,1.40553
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,2.38628
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,2.88594
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,710,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,3.25867
+2002,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,None,NUMBER,2025-03-24T00:00:00,2023,Speed has increased as a result of increase in 5G converge.,2669.0
+2003,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,None,NUMBER,2025-03-24T00:00:00,2023,Speed has increased as a result of increase in 5G converge.,20313.0
+2004,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,None,NUMBER,2025-03-24T00:00:00,2023,Speed has increased as a result of increase in 5G converge.,60000.0
+2005,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,None,NUMBER,2025-03-24T00:00:00,2023,Speed has increased as a result of increase in 5G converge.,165290.0
+2006,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,None,NUMBER,2025-03-24T00:00:00,2023,Speed has increased as a result of increase in 5G converge.,335112.0
+2007,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,None,NUMBER,2025-03-24T00:00:00,2023,Speed has increased as a result of increase in 5G converge.,378000.0
+2008,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,None,NUMBER,2025-03-24T00:00:00,2023,Speed has increased as a result of increase in 5G converge.,426000.0
+2009,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,None,NUMBER,2025-03-24T00:00:00,2023,Speed has increased as a result of increase in 5G converge.,481000.0
+2010,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,None,NUMBER,2025-03-24T00:00:00,2023,Speed has increased as a result of increase in 5G converge.,743000.0
+2011,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,None,NUMBER,2025-03-24T00:00:00,2023,Speed has increased as a result of increase in 5G converge.,907000.0
+2012,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,None,NUMBER,2025-03-24T00:00:00,2023,Speed has increased as a result of increase in 5G converge.,1107200.0
+2013,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,None,NUMBER,2025-03-24T00:00:00,2023,Speed has increased as a result of increase in 5G converge.,1615210.0
+2014,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,None,NUMBER,2025-03-24T00:00:00,2023,Speed has increased as a result of increase in 5G converge.,1706313.0
+2015,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,None,NUMBER,2025-03-24T00:00:00,2023,Speed has increased as a result of increase in 5G converge.,1409347.0
+2016,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,None,NUMBER,2025-03-24T00:00:00,2023,Speed has increased as a result of increase in 5G converge.,1150770.0
+2017,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,None,NUMBER,2025-03-24T00:00:00,2023,Speed has increased as a result of increase in 5G converge.,1123189.0
+2018,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,None,NUMBER,2025-03-24T00:00:00,2023,Speed has increased as a result of increase in 5G converge.,1107013.0
+2019,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,None,NUMBER,2025-03-24T00:00:00,2023,Speed has increased as a result of increase in 5G converge.,1250356.0
+2020,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,None,NUMBER,2025-03-24T00:00:00,2023,Speed has increased as a result of increase in 5G converge.,1303057.0
+2021,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,None,NUMBER,2025-03-24T00:00:00,2023,Speed has increased as a result of increase in 5G converge.,1694648.0
+2022,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,None,NUMBER,2025-03-24T00:00:00,2023,Speed has increased as a result of increase in 5G converge.,1948062.0
+2023,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,None,NUMBER,2025-03-24T00:00:00,2023,Speed has increased as a result of increase in 5G converge.,2152800.0
+2014,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,This figure has increased significantly because the largest fixed IPS has submitted the indicator this time. The company alone contribute about 70 000 mbit/s.,4094.0
+2015,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,This figure has increased significantly because the largest fixed IPS has submitted the indicator this time. The company alone contribute about 70 000 mbit/s.,92324.0
+2016,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,This figure has increased significantly because the largest fixed IPS has submitted the indicator this time. The company alone contribute about 70 000 mbit/s.,45165.0
+2017,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,This figure has increased significantly because the largest fixed IPS has submitted the indicator this time. The company alone contribute about 70 000 mbit/s.,84207.0
+2018,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,This figure has increased significantly because the largest fixed IPS has submitted the indicator this time. The company alone contribute about 70 000 mbit/s.,48995.0
+2019,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,This figure has increased significantly because the largest fixed IPS has submitted the indicator this time. The company alone contribute about 70 000 mbit/s.,62518.0
+2020,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,This figure has increased significantly because the largest fixed IPS has submitted the indicator this time. The company alone contribute about 70 000 mbit/s.,8196.0
+2021,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,This figure has increased significantly because the largest fixed IPS has submitted the indicator this time. The company alone contribute about 70 000 mbit/s.,5145.0
+2022,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,This figure has increased significantly because the largest fixed IPS has submitted the indicator this time. The company alone contribute about 70 000 mbit/s.,7969.0
+2023,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,This figure has increased significantly because the largest fixed IPS has submitted the indicator this time. The company alone contribute about 70 000 mbit/s.,6374.0
+2014,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,646666.0
+2015,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,1079088.0
+2016,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,847293.0
+2017,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,694624.0
+2018,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,650947.0
+2019,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,596266.0
+2020,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,443637.0
+2021,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,221881.0
+2022,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,139887.0
+2023,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,86544.0
+2014,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,Speed has increased as a result of increase in 5G converge.,167715.0
+2015,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,Speed has increased as a result of increase in 5G converge.,237935.0
+2016,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,Speed has increased as a result of increase in 5G converge.,258312.0
+2017,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,Speed has increased as a result of increase in 5G converge.,344358.0
+2018,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,Speed has increased as a result of increase in 5G converge.,407071.0
+2019,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,Speed has increased as a result of increase in 5G converge.,591572.0
+2020,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,Speed has increased as a result of increase in 5G converge.,851224.0
+2021,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,Speed has increased as a result of increase in 5G converge.,1467622.0
+2022,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,Speed has increased as a result of increase in 5G converge.,1800206.0
+2023,A,0,Independent Communications Authority of South Africa,IT_NET_BBNDN,710,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,Speed has increased as a result of increase in 5G converge.,2059882.0
